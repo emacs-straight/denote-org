@@ -783,7 +783,7 @@ Author/maintainer
 Contributions to code or the manual
      Peter Prevos, Vedang Manerikar, morivan.
 Ideas and user feedback
-     GCamp6, Jung Han, Matt Nolan, Tonus.
+     GCamp6, Jung Han, Matt Nolan, Tonus, knelby.
 
 
 File: denote-org.info,  Node: GNU Free Documentation License,  Next: Indices,  Prev: Acknowledgements,  Up: Top
@@ -1355,11 +1355,11 @@ Node: GNU ELPA package33215
 Node: Manual installation33781
 Node: Sample configuration34567
 Node: Acknowledgements35406
-Node: GNU Free Documentation License35834
-Node: Indices60995
-Node: Function index61172
-Node: Variable index62954
-Node: Concept index63283
+Node: GNU Free Documentation License35842
+Node: Indices61003
+Node: Function index61180
+Node: Variable index62962
+Node: Concept index63291
 
 End Tag Table
 

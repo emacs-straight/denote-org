@@ -1,2 +1,2 @@
 ;; Generated package description from denote-org.el  -*- mode: lisp-data; no-byte-compile: t; lexical-binding:t -*-
-(define-package "denote-org" "0.3.0.0.20261016.7" "Denote extensions for Org mode" '((emacs "28.1") (denote "4.0.0")) :commit "bf72744331f8bc3d565d1e23ebc200174cd88bb4" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/denote-org")
+(define-package "denote-org" "0.3.1.0.20261203.0" "Denote extensions for Org mode" '((emacs "28.1") (denote "4.0.0")) :commit "a2e41458a014ebeefa19b197801ab7792b2ae05a" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/denote-org")
